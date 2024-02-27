@@ -1,5 +1,13 @@
-## Components
-<a name="components"></a>
+<!-- toc -->
+- [Section 1](#section-1)
+
+## Section 1
+<a name="section-1"></a>
+
+|        Component       |              Feature            |    Link     |
+| -----------------------|:-------------------------------:| -----------:|
+| Ячейка 1               | Ячейка 2                       | Ячейка 3    |
+
 <h2> Build Prototype </h2>
 <table>
   <tr>
