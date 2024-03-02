@@ -5,6 +5,8 @@
 - [Battery](#battery)
 - [SD Card](#sd)
 - [IR](#ir)
+- [LoRa](#lora)
+
 
 
 ## Components
@@ -22,7 +24,7 @@
 | IR Receiver               | Reading infrared signals | [Link](https://www.aliexpress.com/item/3256806068951341.html?spm=a2g0o.cart.0.0.427a38da0B8DII&mp=1) |
 | IR Transmitter            | Sending infrared signals | [Link](https://www.aliexpress.com/item/3256806068951341.html?spm=a2g0o.cart.0.0.427a38da0B8DII&mp=1) |
 | Case                      | A place where it all comes together | [Link](https://www.aliexpress.com/item/1005006283741317.html?spm=a2g0o.cart.0.0.35cc38daARvHWK&mp=1) | 
-| LoRa with antenna         |Attacks on LoRa long-range networks  | [Link](https://www.aliexpress.com/item/1005004531962944.html?spm=a2g0o.cart.0.0.35cc38daARvHWK&mp=1) |
+| LoRa RA-2 with antenna         |Attacks on LoRa long-range networks  | [Link](https://www.aliexpress.com/item/1005004531962944.html?spm=a2g0o.cart.0.0.35cc38daARvHWK&mp=1) |
 
 
 ## Display 
@@ -77,19 +79,34 @@ You can use any pins later by changing them in settings.h
 | 18     |  CLK      |
 | 19     |  MISO     |
 
-## Components
+## IR Receiver and Transmitter
 <a name="ir"></a>
 ![ir_to_esp32](https://github.com/Naster17/ESP32Ninja/assets/62520991/5e408f1c-3665-4940-8b83-b54eeadb0525)
 
 | ESP32  | Receiver  |
 |--------|-----------|
 | 3.3v   |   +       |
-|GND     |   -       |
-| out    |   22      |
+| GND    |   -       |
+| 22    |   out     |
 
 
 | ESP32  |Transmitter|
 |--------|-----------|
 | 3.3v   |   +       |
 |GND     |   -       |
-| out    |   21      |
+| 21     |   out      |
+
+# LoRa Ra-2
+<a name="lora"></a>
+![lora_to_esp32](https://github.com/Naster17/ESP32Ninja/assets/62520991/7c14fe15-e9ed-4451-a448-1b40dd7bf601)
+
+| ESP32  |LoRa Ra-2  |
+|--------|-----------|
+| 3.3v   |   +       |
+|  GND   |   -       |
+| 18     |   SCK      |
+| 19     | MISO |
+| 23    | MOSI|
+| 14    | NS |
+| 13    | RST |
+| DIO0 | 12 |
