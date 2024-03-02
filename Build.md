@@ -14,7 +14,7 @@
 
 |        Component          |              Feature            |           Link                                        |
 | --------------------------|:-------------------------------:| -----------------------------------------------------:|
-| Cart With All Components  | ⚠️ Be careful when adding ⚠️   |   [Share-a-cart](https://share-a-cart.com/get/ABYQX)  |
+| Cart With All Components  | ⚠️Do not mix up the components and be careful ⚠️   |   [Share-a-cart](https://share-a-cart.com/get/ABYQX)  |
 | ESP32-WROOM-32U           | Series U adds the ability to customize antennas | [Link](https://www.aliexpress.com/item/3256806150187598.html?spm=a2g0o.cart.0.0.3afd38daPgK5F1&mp=1) |
 | TFT 1.8 Display           | Expanding the capabilities of the device and adding cool features | [Link](https://www.aliexpress.com/item/3256805923365102.html?spm=a2g0o.cart.0.0.3afd38daPgK5F1&mp=1) |
 | Buttons (to choose)       | Calling attacks using hotkeys, controlling the device | [Link](https://www.aliexpress.com/item/3256804012681741.html?spm=a2g0o.cart.0.0.427a38da0B8DII&mp=1) |
