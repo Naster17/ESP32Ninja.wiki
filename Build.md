@@ -35,9 +35,13 @@
 |   18      |    SCK    |
 |   15      |    LED    | 
 
+You can use any pins later by changing them in settings.h
+
 ## Buttons
 <a name="buttons"></a>
-![buttons_to_esp32](https://github.com/Naster17/ESP32Ninja/assets/62520991/773c7529-1e76-4b96-8b9a-e9dc6741abab)
+
+![buttons_to_esp32](https://github.com/Naster17/ESP32Ninja/assets/62520991/5777b704-c272-4132-b897-ac09d6cfd3f7)
+
 |  ESP32  |  Button  |
 |---------|----------|
 |   32    |  UP      |
@@ -48,3 +52,7 @@
 |   36    |  FREE    |
 
 pin 36 uses a pull-up resistor, This is due to a lack of pins
+
+You can use any pins later by changing them in settings.h
+
+
