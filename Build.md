@@ -1,6 +1,6 @@
 <!-- toc -->
 - [Components](#components)
-
+- [Display](#display)
 ## Components
 <a name="section-1"></a>
 
@@ -17,3 +17,6 @@
 | IR Transmitter            | Sending infrared signals | [Link](https://www.aliexpress.com/item/3256806068951341.html?spm=a2g0o.cart.0.0.427a38da0B8DII&mp=1) |
 | Case                      | A place where it all comes together | [Link](https://www.aliexpress.com/item/1005006283741317.html?spm=a2g0o.cart.0.0.35cc38daARvHWK&mp=1) | 
 | LoRa with antenna         |Attacks on LoRa long-range networks  | [Link](https://www.aliexpress.com/item/1005004531962944.html?spm=a2g0o.cart.0.0.35cc38daARvHWK&mp=1) |
+
+
+## Display 
