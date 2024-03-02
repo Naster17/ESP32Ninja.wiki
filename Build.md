@@ -2,6 +2,10 @@
 - [Components](#components)
 - [Display](#display)
 - [Buttons](#buttons)
+- [Battery](#battery)
+- [SD Card](#sd)
+- [IR](#ir)
+
 
 ## Components
 <a name="components"></a>
@@ -55,4 +59,37 @@ pin 36 uses a pull-up resistor, This is due to a lack of pins
 
 You can use any pins later by changing them in settings.h
 
+## Battery
+<a name="battery"></a>
+![battary](https://github.com/Naster17/ESP32Ninja/assets/62520991/7d1c3680-2c82-475b-8e63-e24cf754bedf)
 
+## SD Card
+<a name="sd"></a>
+
+![sq_to_esp32](https://github.com/Naster17/ESP32Ninja/assets/62520991/3f1b9680-dc7e-4e61-886a-277b5004d94b)
+
+| ESP32  | SD module |
+|--------|-----------|
+| 3.3v   |   3.3v    |
+|GND     |   GND     |
+| 5      |   CS      |
+| 23     |   MOSI    |
+| 18     |  CLK      |
+| 19     |  MISO     |
+
+## Components
+<a name="ir"></a>
+![ir_to_esp32](https://github.com/Naster17/ESP32Ninja/assets/62520991/5e408f1c-3665-4940-8b83-b54eeadb0525)
+
+| ESP32  | Receiver  |
+|--------|-----------|
+| 3.3v   |   +       |
+|GND     |   -       |
+| out    |   22      |
+
+
+| ESP32  |Transmitter|
+|--------|-----------|
+| 3.3v   |   +       |
+|GND     |   -       |
+| out    |   21      |
