@@ -1,8 +1,10 @@
 <!-- toc -->
 - [Components](#components)
 - [Display](#display)
+- [Buttons](#buttons)
+
 ## Components
-<a name="section-1"></a>
+<a name="components"></a>
 
 |        Component          |              Feature            |           Link                                        |
 | --------------------------|:-------------------------------:| -----------------------------------------------------:|
@@ -20,3 +22,29 @@
 
 
 ## Display 
+<a name="display"></a>
+![tft_to_esp32](https://github.com/Naster17/ESP32Ninja/assets/62520991/430529ff-ae5d-4550-b8cf-62feb900f7f8)
+|   ESP32   |  Display  |
+|-----------|-----------|
+|   3.3V    |    VCC    |
+|   GND     |    GND    |
+|   17      |    CS     |
+|   2       |    RESET  |
+|   4       |    A0     |
+|   23      |    SDA    |
+|   18      |    SCK    |
+|   15      |    LED    | 
+
+## Buttons
+<a name="buttons"></a>
+![buttons_to_esp32](https://github.com/Naster17/ESP32Ninja/assets/62520991/773c7529-1e76-4b96-8b9a-e9dc6741abab)
+|  ESP32  |  Button  |
+|---------|----------|
+|   32    |  UP      |
+|   26    |  DOWN    |
+|   33    |  LEFT    |
+|   27    |  RIGHT   |
+|   25    |  OK      |
+|   36    |  FREE    |
+
+pin 36 uses a pull-up resistor, This is due to a lack of pins
