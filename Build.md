@@ -96,7 +96,7 @@ You can use any pins later by changing them in settings.h
 |GND     |   -       |
 | 21     |   out      |
 
-# LoRa Ra-2
+## LoRa Ra-2
 <a name="lora"></a>
 ![lora_to_esp32](https://github.com/Naster17/ESP32Ninja/assets/62520991/7c14fe15-e9ed-4451-a448-1b40dd7bf601)
 
